@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node / Java build artifacts (if you add code later)
+node_modules/
+dist/
+build/
+target/
+*.log
+
+
